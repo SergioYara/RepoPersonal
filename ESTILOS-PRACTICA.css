@@ -1,0 +1,95 @@
+
+body{
+    background-color: rgb(255, 156, 217);
+}
+
+
+header {
+    background-color: rgba(192, 21, 192);
+    display:flex;
+    padding: 50px;
+    padding-bottom: 30px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    position: fixed;
+    width: 100%;
+}
+
+nav{
+    display: flex;
+    text-align: end;
+    padding-left: 600px;
+}
+#menu {
+    padding: 0px 30px;
+}
+
+
+main{
+
+    display: flex;
+    padding-top: 100px;
+}
+
+.ImgProductos{
+    width: 200px;
+    height: 200px;
+    object-fit: cover; 
+    margin: 30px;
+    border: 10px  rgb(175, 58, 130);
+    border-style: dashed;
+}
+
+#descripcion p{
+    font-family:cursive;
+    padding-top: 30px;
+}
+
+ 
+
+aside img{
+    height: 200px;
+    width: 200px;
+    margin: 30px;
+    border: 10px solid blueviolet;
+}
+
+.productos{
+display: flex;
+}
+
+#descripcion{
+    margin: 30px;
+}
+
+#main2{
+    background-color: rgb(104, 42, 104);
+}
+
+
+
+
+footer{
+    background-color: rgb(104, 42, 104);
+    color: rgb(255, 156, 217);
+    
+}
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+
+
+
+
+
